@@ -1,0 +1,20 @@
+{
+    "graphical": true,
+    "name": "Nome do Robo",
+    "version": "1.0",
+    "authors": [
+        "Nome do Aluno"
+    ],
+    "description": "Breve descrição da estratégia.",
+    "programmingLang": "Java",
+    "gameTypes": [
+        "classic"
+    ],
+    "platform": "JVM",
+    "boot": {
+        "dependsOn": [
+            "java"
+        ],
+        "command": "./run.sh"
+    }
+}
